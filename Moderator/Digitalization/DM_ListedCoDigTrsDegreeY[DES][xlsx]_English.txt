@@ -1,0 +1,7 @@
+SgnYear [Statistical Year] – null
+Symbol [Stock Code] – null
+AITechnology [Artificial Intelligence Technology] – Counts the frequency of AI technology sub-indicators appearing in the report.
+BlockChainTechnology [Blockchain Technology] – Counts the frequency of blockchain technology sub-indicators appearing in the report.
+CloudComputingTech [Cloud Computing Technology] – Counts the frequency of cloud computing technology sub-indicators appearing in the report.
+BigDataTechnology [Big Data Technology] – Counts the frequency of big data technology sub-indicators appearing in the report.
+DigitalTechApplication [Digital Technology Application] – Counts the frequency of digital technology application sub-indicators appearing in the report.

@@ -1,0 +1,7 @@
+SgnYear [统计年度] - null
+Symbol [证券代码] - null
+AITechnology [人工智能技术] - 计算人工智能技术的细分指标在报告中出现的频次。
+BlockChainTechnology [区块链技术] - 计算区块链技术的细分指标在报告中出现的频次。
+CloudComputingTech [云计算技术] - 计算云计算技术的细分指标在报告中出现的频次。
+BigDataTechnology [大数据技术] - 计算大数据技术的细分指标在报告中出现的频次。
+DigitalTechApplication [数字技术应用] - 计算数字技术应用的细分指标在报告中出现的频次。
